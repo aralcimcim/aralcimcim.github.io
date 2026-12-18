@@ -2,7 +2,7 @@
 layout: default
 title: Home
 permalink: /
-description: Aral Cimcim — machine learning engineer working on graph neural networks, conditional diffusion, computational pathology, and NLP.
+description: medical informatics
 portfolio: true
 ---
 
