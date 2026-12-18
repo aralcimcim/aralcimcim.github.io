@@ -8,10 +8,9 @@ Personal portfolio for research and software in molecular machine learning, comp
 
 - `_pages/home.md`: homepage and research areas.
 - `_pages/about.md`: biography.
-- `_pages/research.md`: research, reproduced papers, and summer schools.
+- `_pages/research.md`: reproduced papers.
 - `_pages/software.md` and `_pages/contact.md` provide the Software and Contact pages.
 - `_projects/`: project descriptions.
-- `_data/selected_work.yml`: featured projects.
 - `assets/css/academic.css`: portfolio styling.
 - `profile/vita_en.pdf`: personal CV.
 

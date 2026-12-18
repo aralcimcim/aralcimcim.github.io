@@ -15,7 +15,6 @@
   --heading-font: var(--body-font);
   --text-size: 1.125rem;
   --text-small: 1rem;
-  --text-label: 0.75rem;
   --text-control: 0.875rem;
   --space-section: clamp(3rem, 7vw, 5.5rem);
   --max-content-width: 1200px;
@@ -235,10 +234,6 @@ html body .about-intro {
   line-height: 1.65;
 }
 /* A simple text introduction and numbered research areas. */
-.research-kicker {
-  font: 400 var(--text-label)/1.6 var(--mono-font);
-  letter-spacing: 0.065em;
-}
 .home-hero {
   margin-bottom: clamp(2.5rem, 5vw, 4rem);
 }
@@ -374,152 +369,6 @@ html body .research-feature h2 {
   max-width: 74ch;
   color: var(--muted);
 }
-.research-kicker {
-  color: var(--accent);
-}
-.research-method {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 13px;
-  margin: 26px 0;
-  color: var(--muted);
-  font: 400 var(--text-control)/1.5 var(--mono-font);
-}
-.research-method span {
-  padding: 8px 10px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-.research-method b {
-  font-weight: 400;
-  color: var(--accent);
-}
-html body .research-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  color: var(--accent);
-  font: 400 0.8125rem/1.5 var(--mono-font);
-  text-decoration: none;
-}
-.research-cta:hover {
-  text-decoration: underline;
-}
-.research-section {
-  margin-top: 30px;
-}
-.research-section-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 22px;
-  margin-bottom: 23px;
-}
-.research-section-heading > span {
-  color: var(--accent);
-  font: 400 0.75rem var(--mono-font);
-}
-.research-section-heading h2 {
-  margin: 0;
-}
-.research-timeline {
-  border-top: 1px solid var(--line);
-}
-.school-entry {
-  display: grid;
-  grid-template-columns: 185px minmax(0, 1fr);
-  gap: 28px;
-  padding: 25px 0;
-  border-bottom: 1px solid var(--line);
-}
-.school-date {
-  padding-top: 4px;
-  color: var(--accent);
-  font: 400 0.75rem/1.6 var(--mono-font);
-}
-html body .school-entry h3 {
-  font-size: 1.4rem;
-  margin-bottom: 10px;
-}
-.school-entry p {
-  margin: 6px 0;
-}
-.school-entry .school-place {
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-/* Project entries share the same accent and surface colors as every page. */
-.work-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  align-items: start;
-  gap: 38px;
-  margin-bottom: 26px;
-  padding: 28px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  transition: border-color 220ms ease;
-}
-.work-row:hover {
-  border-color: var(--accent);
-}
-.work-row--text {
-  grid-template-columns: minmax(0, 1fr);
-}
-.work-row--text .work-copy {
-  max-width: 800px;
-}
-.work-label {
-  display: flex;
-  align-items: baseline;
-  gap: 13px;
-  margin-bottom: 10px;
-  color: var(--accent);
-  font: 400 var(--text-label)/1.6 var(--mono-font);
-  letter-spacing: 0.035em;
-}
-.work-number {
-}
-.work-status {
-  display: inline-block;
-  padding: 3px 8px;
-  margin-bottom: 10px;
-  border: 1px solid var(--line);
-  color: var(--muted);
-  font: 400 var(--text-label)/1.5 var(--mono-font);
-}
-html body .work-copy h2,
-html body .work-copy h3 {
-  margin: 4px 0 14px;
-  font-size: 1.75rem;
-}
-html body .work-copy :is(h2, h3) a {
-  color: var(--ink);
-}
-html body .work-copy :is(h2, h3) a:hover {
-  color: var(--accent);
-}
-.work-copy > p {
-  margin-bottom: 15px;
-  font-size: 1.0625rem;
-}
-.work-copy .work-metadata {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin: 20px 0;
-}
-.work-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 8px;
-  color: var(--accent);
-  background: var(--paper);
-  border: 1px solid var(--line);
-  font: 400 var(--text-label)/1.5 var(--mono-font);
-}
 /* Tool names remain readable alongside the locally embedded icons. */
 .tool-icon {
   display: block;
@@ -555,55 +404,6 @@ html body .work-copy :is(h2, h3) a:hover {
   color: var(--ink);
   font: 400 var(--text-control)/1.5 var(--mono-font);
 }
-.work-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-}
-html body .work-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  gap: 10px;
-  color: var(--accent);
-  font: 400 var(--text-control)/1.5 var(--mono-font);
-  text-decoration: none;
-}
-html body .work-links a:hover {
-  color: var(--accent-hover);
-}
-.work-figure {
-  margin: 0;
-  min-width: 0;
-}
-.work-image {
-  display: flex;
-  aspect-ratio: 12/7;
-  align-items: center;
-  justify-content: center;
-  background: var(--wash);
-  border: 1px solid var(--line);
-}
-html body .work-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-.work-figure figcaption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 6px 12px;
-  margin-top: 10px;
-  color: var(--muted);
-  font-size: 0.75rem;
-}
-.work-figure figcaption a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-}
 .project-preview {
   margin: 28px 0;
   border: 1px solid var(--line);
@@ -636,10 +436,6 @@ code {
   }
   html body .home-hero h1 {
     font-size: clamp(2.4rem, 5vw, 3.25rem);
-  }
-  .work-row {
-    gap: 25px;
-    padding: 24px;
   }
 }
 @media (max-width: 767px) {
@@ -703,25 +499,6 @@ code {
   html body .field-copy h3 {
     font-size: 1.5rem;
   }
-  .work-row {
-    grid-template-columns: 1fr;
-    gap: 22px;
-    padding: 20px;
-  }
-  .work-figure figcaption a {
-    min-height: 44px;
-  }
-  .school-entry {
-    grid-template-columns: 1fr;
-    gap: 8px;
-  }
-  .research-method {
-    gap: 8px;
-    font-size: 0.6875rem;
-  }
-  .research-method span {
-    padding: 7px;
-  }
   .post table {
     font-size: 0.875rem;
   }
@@ -746,8 +523,7 @@ code {
     background: white;
     color: black;
   }
-  .area-card,
-  .work-row {
+  .area-card {
     break-inside: avoid;
   }
 }

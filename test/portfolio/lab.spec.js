@@ -26,9 +26,7 @@ test("all portfolio pages share a dark palette under either system preference", 
           tokens: ["--paper", "--surface", "--ink", "--muted", "--line", "--accent", "--accent-hover"].map((token) =>
             root.getPropertyValue(token).trim()
           ),
-          accents: [...document.querySelectorAll(".work-label, .work-chip, .work-links a, .research-kicker, .research-cta")].map(
-            (el) => getComputedStyle(el).color
-          ),
+          accents: [...document.querySelectorAll(".tool-icon, .research-feature a")].map((el) => getComputedStyle(el).color),
         };
       });
       expect(palette.scheme).toBe("dark");
