@@ -413,76 +413,6 @@ html body .school-entry h3 {
   font-size: 0.9375rem;
 }
 /* Project entries share the same accent and surface colors as every page. */
-.work-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  align-items: start;
-  gap: 38px;
-  margin-bottom: 26px;
-  padding: 28px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  transition: border-color 220ms ease;
-}
-.work-row:hover {
-  border-color: var(--accent);
-}
-.work-row--text {
-  grid-template-columns: minmax(0, 1fr);
-}
-.work-row--text .work-copy {
-  max-width: 800px;
-}
-.work-label {
-  display: flex;
-  align-items: baseline;
-  gap: 13px;
-  margin-bottom: 10px;
-  color: var(--accent);
-  font: 400 var(--text-label)/1.6 var(--mono-font);
-  letter-spacing: 0.035em;
-}
-.work-number {
-}
-.work-status {
-  display: inline-block;
-  padding: 3px 8px;
-  margin-bottom: 10px;
-  border: 1px solid var(--line);
-  color: var(--muted);
-  font: 400 var(--text-label)/1.5 var(--mono-font);
-}
-html body .work-copy h2,
-html body .work-copy h3 {
-  margin: 4px 0 14px;
-  font-size: 1.75rem;
-}
-html body .work-copy :is(h2, h3) a {
-  color: var(--ink);
-}
-html body .work-copy :is(h2, h3) a:hover {
-  color: var(--accent);
-}
-.work-copy > p {
-  margin-bottom: 15px;
-  font-size: 1.0625rem;
-}
-.work-copy .work-metadata {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin: 20px 0;
-}
-.work-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 8px;
-  color: var(--accent);
-  background: var(--paper);
-  border: 1px solid var(--line);
-  font: 400 var(--text-label)/1.5 var(--mono-font);
-}
 /* Tool names remain readable alongside the locally embedded icons. */
 .tool-icon {
   display: block;
@@ -518,23 +448,6 @@ html body .work-copy :is(h2, h3) a:hover {
   color: var(--ink);
   font: 400 var(--text-control)/1.5 var(--mono-font);
 }
-.work-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-}
-html body .work-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  gap: 10px;
-  color: var(--accent);
-  font: 400 var(--text-control)/1.5 var(--mono-font);
-  text-decoration: none;
-}
-html body .work-links a:hover {
-  color: var(--accent-hover);
-}
 code {
   font-family: var(--mono-font);
   font-size: 0.8em;
@@ -549,10 +462,6 @@ code {
   }
   html body .home-hero h1 {
     font-size: clamp(2.4rem, 5vw, 3.25rem);
-  }
-  .work-row {
-    gap: 25px;
-    padding: 24px;
   }
 }
 @media (max-width: 767px) {
@@ -616,11 +525,6 @@ code {
   html body .field-copy h3 {
     font-size: 1.5rem;
   }
-  .work-row {
-    grid-template-columns: 1fr;
-    gap: 22px;
-    padding: 20px;
-  }
   .school-entry {
     grid-template-columns: 1fr;
     gap: 8px;
@@ -649,8 +553,7 @@ code {
     background: white;
     color: black;
   }
-  .area-card,
-  .work-row {
+  .area-card {
     break-inside: avoid;
   }
 }
