@@ -1,6 +1,6 @@
 # Portfolio design
 
-The portfolio uses its existing Jekyll generator, GitHub Pages workflow, URLs, metadata and project records. The homepage contains a text heading and three numbered research areas. It has no illustration, animation or animation controls. Selected work, homepage action buttons, category chips and the Now section remain removed.
+The portfolio uses its existing Jekyll generator, GitHub Pages workflow, URLs, metadata and project records. The homepage contains a text heading and two numbered research areas. It has no illustration, animation or animation controls. Selected work, homepage action buttons, category chips and the Now section remain removed.
 
 ## Appearance
 

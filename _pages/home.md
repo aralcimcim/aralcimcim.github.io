@@ -16,17 +16,13 @@ portfolio: true
   <section class="research-areas-section" aria-labelledby="areas-heading">
     <div class="section-heading"><h2 id="areas-heading">Research Areas:</h2></div>
     <ol class="research-areas">
-      <li class="area-card" data-field="geometry">
+      <li class="area-card">
         <span class="field-index" aria-hidden="true">01</span>
-        <div class="field-copy"><h3>Geometric Deep Learning &amp; Generative Models</h3><p>Geometric graph neural networks (GNNs) and SE(3)/E(3)-equivariant conditional diffusion models for molecular property prediction and structure-conditioned de novo drug design.</p></div>
+        <h3>VLMs</h3>
       </li>
-      <li class="area-card" data-field="pathology">
+      <li class="area-card">
         <span class="field-index" aria-hidden="true">02</span>
-        <div class="field-copy"><h3>Multimodal Vision-Language</h3><p>Vision-Language Models (VLMs) and multi-gigapixel whole-slide image (WSI) representation models for computational pathology.</p></div>
-      </li>
-      <li class="area-card" data-field="retrieval">
-        <span class="field-index" aria-hidden="true">03</span>
-        <div class="field-copy"><h3>Information Retrieval &amp; NLP</h3><p>End-to-end ML pipelines, fine-tuning dense retrievers for domain-based embeddings, semantic search, and RAG architectures.</p></div>
+        <h3>Geometric Deep Learning</h3>
       </li>
     </ol>
   </section>
