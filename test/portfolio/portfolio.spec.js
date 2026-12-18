@@ -3,7 +3,7 @@ const path = require("node:path");
 const prefix = process.env.PORTFOLIO_BASE_PATH || "";
 
 for (const width of [375, 768, 1024, 1440]) {
-  for (const route of ["", "research/", "industry/", "about/"]) {
+  for (const route of ["", "research/", "software/", "about/", "contact/"]) {
     test(`${route || "home"} at ${width}px: layout, assets, headings and console`, async ({ page }) => {
       await page.setViewportSize({ width, height: 1000 });
       const errors = [];
@@ -132,7 +132,7 @@ test("text contrast and reduced motion across the main pages", async ({ page }) 
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const theme of ["light", "dark"]) {
     await page.emulateMedia({ colorScheme: theme });
-    for (const route of ["./", "./research/", "./industry/", "./about/"]) {
+    for (const route of ["./", "./research/", "./software/", "./about/", "./contact/"]) {
       await page.goto(route);
       const failures = await page.evaluate(() => {
         const rgb = (value) => (value.match(/[\d.]+/g) || []).map(Number);
@@ -184,7 +184,7 @@ test("text contrast and reduced motion across the main pages", async ({ page }) 
 });
 
 test("local calls to action and their fragment targets exist", async ({ page, request }) => {
-  for (const route of ["./", "./research/", "./industry/", "./about/"]) {
+  for (const route of ["./", "./research/", "./software/", "./about/", "./contact/"]) {
     await page.goto(route);
     const links = await page.locator("a[href]").evaluateAll((items) => [...new Set(items.map((item) => item.href))]);
     for (const href of links.filter((url) => url.startsWith("http://127.0.0.1:4188"))) {

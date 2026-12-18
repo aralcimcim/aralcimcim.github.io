@@ -29,8 +29,8 @@
         >Research</a
       >
       <a
-        href="{{ '/industry/' | relative_url }}"
-        {% if page.url contains '/industry/' or page.category == 'Software' %}
+        href="{{ '/software/' | relative_url }}"
+        {% if page.url contains '/software/' or page.category == 'Software' %}
           aria-current="page"
         {% endif %}
         >Software</a
@@ -42,7 +42,13 @@
         {% endif %}
         >About</a
       >
-      <a href="mailto:{{ site.data.socials.email }}">Contact</a>
+      <a
+        href="{{ '/contact/' | relative_url }}"
+        {% if page.url == '/contact/' %}
+          aria-current="page"
+        {% endif %}
+        >Contact</a
+      >
     </div>
   </nav>
   {% if site.enable_progressbar and page.portfolio != true %}
