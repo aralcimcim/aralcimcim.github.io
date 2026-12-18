@@ -15,7 +15,6 @@
   --heading-font: var(--body-font);
   --text-size: 1.125rem;
   --text-small: 1rem;
-  --text-label: 0.75rem;
   --text-control: 0.875rem;
   --space-section: clamp(3rem, 7vw, 5.5rem);
   --max-content-width: 1200px;
@@ -370,49 +369,6 @@ html body .research-feature h2 {
   max-width: 74ch;
   color: var(--muted);
 }
-.research-section {
-  margin-top: 30px;
-}
-.research-section-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 22px;
-  margin-bottom: 23px;
-}
-.research-section-heading > span {
-  color: var(--accent);
-  font: 400 0.75rem var(--mono-font);
-}
-.research-section-heading h2 {
-  margin: 0;
-}
-.research-timeline {
-  border-top: 1px solid var(--line);
-}
-.school-entry {
-  display: grid;
-  grid-template-columns: 185px minmax(0, 1fr);
-  gap: 28px;
-  padding: 25px 0;
-  border-bottom: 1px solid var(--line);
-}
-.school-date {
-  padding-top: 4px;
-  color: var(--accent);
-  font: 400 0.75rem/1.6 var(--mono-font);
-}
-html body .school-entry h3 {
-  font-size: 1.4rem;
-  margin-bottom: 10px;
-}
-.school-entry p {
-  margin: 6px 0;
-}
-.school-entry .school-place {
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-/* Project entries share the same accent and surface colors as every page. */
 /* Tool names remain readable alongside the locally embedded icons. */
 .tool-icon {
   display: block;
@@ -524,10 +480,6 @@ code {
   }
   html body .field-copy h3 {
     font-size: 1.5rem;
-  }
-  .school-entry {
-    grid-template-columns: 1fr;
-    gap: 8px;
   }
   .post table {
     font-size: 0.875rem;
